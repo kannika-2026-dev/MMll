@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ชีววิถี 3 มิติ — วิทยาลัยเกษตรและเทคโนโลยีพะเยา",
+  "description": "แผนที่ชีววิถี 3 มิติแบบโต้ตอบได้ สไตล์ Low-Poly สีสันสดใส พร้อมป้ายชื่ออาคาร เมนูนำทาง และระบบปรับเวลา กลางวัน/กลางคืน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
